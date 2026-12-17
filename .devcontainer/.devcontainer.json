@@ -3,7 +3,7 @@
   "customizations": {
     "codespaces": {
       "repositories": {
-        "LOGIN/syczmilosz-sudo": {
+        "syczmilosz-sudo/ndp-lab06-prywatne ": {
           "permissions": { "contents": "write" }
           }
         }
